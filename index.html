@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Prague & Amsterdam Itinerary</title>
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 32px 20px 80px;
+    background: #ffffff;
+    color: #1f2328;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    line-height: 1.5;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; }
+  h1 { font-size: 22px; margin: 0 0 2px; }
+  .sub { color: #6e7781; font-size: 13px; margin: 0 0 20px; }
+  h2 {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: #6e7781;
+    border-bottom: 1px solid #e1e4e8;
+    padding-bottom: 6px;
+    margin: 36px 0 14px;
+  }
+  h2:first-of-type { margin-top: 0; }
+  .card {
+    border: 1px solid #e1e4e8;
+    border-radius: 8px;
+    padding: 14px 16px;
+    margin-bottom: 12px;
+    background: #fafbfc;
+  }
+  .card.confirmed { border-left: 3px solid #1a7f37; }
+  .card.canceled { border-left: 3px solid #9a6700; opacity: 0.75; }
+  .card-title { font-weight: 600; font-size: 14.5px; margin-bottom: 2px; }
+  .card-meta { font-size: 13px; color: #444d56; }
+  .tag {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 2px 7px;
+    border-radius: 10px;
+    margin-left: 6px;
+    vertical-align: middle;
+  }
+  .tag.ok { background: #dafbe1; color: #116329; }
+  .tag.warn { background: #fff8c5; color: #7d5a00; }
+  .tag.off { background: #eaeef2; color: #57606a; }
+  .conf { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12.5px; background: #eaeef2; padding: 1px 6px; border-radius: 4px; }
+  .day {
+    border-bottom: 1px solid #eef0f2;
+    padding: 14px 0;
+  }
+  .day:last-child { border-bottom: none; }
+  .day-head { font-weight: 600; font-size: 14.5px; margin-bottom: 6px; }
+  .day ul { margin: 0; padding-left: 20px; }
+  .day li { margin-bottom: 4px; font-size: 14px; }
+  .note { font-size: 13px; color: #6e7781; }
+  .outstanding {
+    background: #fff8f0;
+    border: 1px solid #f4d9a0;
+    border-radius: 8px;
+    padding: 14px 16px;
+  }
+  .outstanding li { margin-bottom: 6px; }
+  a { color: #0969da; }
+  footer { margin-top: 40px; font-size: 12px; color: #8b949e; text-align: center; }
+
+  /* Tabs */
+  .tabs { display: flex; gap: 6px; margin-bottom: 4px; border-bottom: 1px solid #e1e4e8; }
+  .tab-btn {
+    appearance: none;
+    background: none;
+    border: none;
+    font-family: inherit;
+    font-size: 14.5px;
+    font-weight: 600;
+    color: #6e7781;
+    padding: 10px 16px;
+    cursor: pointer;
+    border-bottom: 2px solid transparent;
+    margin-bottom: -1px;
+  }
+  .tab-btn.active { color: #1f2328; border-bottom-color: #0969da; }
+  .tab-panel { display: none; }
+  .tab-panel.active { display: block; }
+
+  /* Weather table */
+  .wx-table { width: 100%; border-collapse: collapse; font-size: 13.5px; margin-bottom: 4px; }
+  .wx-table th, .wx-table td { text-align: left; padding: 7px 8px; border-bottom: 1px solid #eef0f2; }
+  .wx-table th { color: #6e7781; font-weight: 600; font-size: 12px; text-transform: uppercase; letter-spacing: 0.04em; }
+  .wx-note { font-size: 12px; color: #8b949e; margin: 6px 0 0; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <h1>Prague &amp; Amsterdam</h1>
+  <p class="sub">Mark and Nicole · July 10–19, 2026</p>
+
+  <h2>Flights</h2>
+
+  <div class="card confirmed">
+    <div class="card-title">Outbound · Fri, July 10 – Sat, July 11 <span class="tag ok">Ticketed</span></div>
+    <div class="card-meta">
+      Trip CHS/PRG · 1 stop · 13h 06m total<br>
+      AA 2447 · Charleston (CHS) → Philadelphia (PHL) · 1:09 PM – 3:04 PM · Airbus A319<br>
+      2h 56m connection at PHL<br>
+      AA 284 · Philadelphia (PHL) → Prague (PRG) · 6:00 PM Jul 10 – 8:15 AM Jul 11 · Boeing 787-8 · dinner &amp; breakfast<br>
+      Seats: Nicole 23C/27A · Mark 23D/27C — 1 bag each<br>
+      Confirmation — Nicole <span class="conf">GFEPVO</span> · Mark <span class="conf">SYVCSF</span>
+    </div>
+  </div>
+
+  <div class="card confirmed">
+    <div class="card-title">Prague → Amsterdam · Wed, July 15 <span class="tag ok">Confirmed</span></div>
+    <div class="card-meta">
+      KL 1354 · KLM, Boeing 737-800, Economy · Prague (PRG) → Amsterdam (AMS/Schiphol) · 11:15 AM – 12:45 PM<br>
+      37,000 miles + $69 paid online each · Reservation reference <span class="conf">YA5N5Q</span> · €70 fee to change/refund
+    </div>
+  </div>
+
+  <div class="card confirmed">
+    <div class="card-title">Return · Sun, July 19 <span class="tag ok">Confirmed</span></div>
+    <div class="card-meta">
+      UA 908 · Amsterdam (AMS) → Chicago (ORD) · 12:00 PM – 1:45 PM<br>
+      UA 2362 · Chicago (ORD) → Charleston (CHS) · 6:25 PM – 9:48 PM<br>
+      72,000 miles + $234.26 · Confirmation <span class="conf">PQT6PL</span><br>
+      Nicole eTicket 0162116129504 · Mark eTicket 0162116129505
+    </div>
+  </div>
+
+  <h2>Hotels</h2>
+
+  <div class="card confirmed">
+    <div class="card-title"><a href="https://www.falkensteiner.com/en/hotel-prague" target="_blank">Falkensteiner Boutique Hotel Prague</a> <span class="tag ok">Confirmed</span></div>
+    <div class="card-meta">
+      Opletalova 21, Prague 110 00, Czech Republic · +420 222 211 229<br>
+      Check-in Sat Jul 11 (3:00 PM) → Check-out Wed Jul 15 (by 12:00 PM)<br>
+      4 nights, Double Room, 2 adults · Paid in full: €588.93<br>
+      Confirmation <span class="conf">6687788920</span> · PIN <span class="conf">7397</span><br>
+      Free cancellation until Jul 9, 11:59 PM CEST
+    </div>
+  </div>
+
+  <div class="card confirmed">
+    <div class="card-title"><a href="https://www.hyatt.com/andaz/en-US/amsaz-andaz-amsterdam-prinsengracht" target="_blank">Andaz Amsterdam, Prinsengracht, By Hyatt</a> <span class="tag ok">Confirmed</span></div>
+    <div class="card-meta">
+      Prinsengracht 587, 1067 HT Amsterdam · +33 78 218 4499<br>
+      Check-in Wed Jul 15 (3:00 PM) → Check-out Sun Jul 19 (by 12:00 PM)<br>
+      4 nights, Queen Room with Garden View, 2 adults · Total €2,661.75, card ending 4060<br>
+      Confirmation <span class="conf">6495957788</span> · PIN <span class="conf">5376</span><br>
+      Free cancellation until Jul 14, 11:59 PM CEST (€591 fee after)
+    </div>
+  </div>
+
+  <h2>Day by day</h2>
+
+  <div class="tabs">
+    <button class="tab-btn active" data-tab="prague">Prague</button>
+    <button class="tab-btn" data-tab="amsterdam">Amsterdam</button>
+  </div>
+
+  <div class="tab-panel active" id="tab-prague">
+
+    <table class="wx-table">
+      <tr><th>Date</th><th>High / Low</th><th>Sunrise</th><th>Sunset</th></tr>
+      <tr><td>Fri, Jul 10</td><td>77° / 55°</td><td>5:04 AM</td><td>9:10 PM</td></tr>
+      <tr><td>Sat, Jul 11</td><td>80° / 55°</td><td>5:05 AM</td><td>9:09 PM</td></tr>
+      <tr><td>Sun, Jul 12</td><td>80° / 57°</td><td>5:06 AM</td><td>9:09 PM</td></tr>
+      <tr><td>Mon, Jul 13</td><td>80° / 57°</td><td>5:07 AM</td><td>9:08 PM</td></tr>
+      <tr><td>Tue, Jul 14</td><td>86° / 59°</td><td>5:08 AM</td><td>9:07 PM</td></tr>
+      <tr><td>Wed, Jul 15</td><td>91° / 62°</td><td>5:09 AM</td><td>9:06 PM</td></tr>
+    </table>
+    <p class="wx-note">Highs/lows are long-range forecast averages (<a href="https://www.weather25.com/" target="_blank">weather25.com</a>) and will firm up closer to the trip. Sunrise/sunset from <a href="https://www.timeanddate.com/" target="_blank">timeanddate.com</a>.</p>
+
+    <div class="day">
+      <div class="day-head">Fri, July 10 — Depart Charleston</div>
+      <ul>
+        <li>11:00 AM — Leave house, Uber to airport</li>
+        <li>AA2447 CHS→PHL 1:09 PM, then AA284 PHL→PRG 6:00 PM (overnight)</li>
+      </ul>
+    </div>
+
+    <div class="day">
+      <div class="day-head">Sat, July 11 — Arrive Prague</div>
+      <ul>
+        <li>Land PRG 8:15 AM</li>
+        <li>Taxi/Uber from airport to hotel, ~30 min drive</li>
+        <li>~10:00 AM — Arrive Falkensteiner Boutique Hotel Prague: drop luggage, get breakfast (official check-in from 3:00 PM)</li>
+        <li>Dinner: <a href="https://lokal-dlouha.ambi.cz/en/menu/?id=11276" target="_blank">Lokál Dlouhááá</a> — classic walk-in Czech beer hall on Dlouhá street, tank Pilsner Urquell, svíčková &amp; guláš. No reservation needed or possible.</li>
+        <li>Nightlife (no set order): Bed, Moon, Hemingway Bar, JazzDock, Chapeau Rouge, EPIC, Karlovy Lázně</li>
+      </ul>
+    </div>
+
+    <div class="day">
+      <div class="day-head">Sun, July 12 — Prague</div>
+      <ul>
+        <li>7:00 PM — <a href="https://www.terasauzlatestudne.cz/en" target="_blank">Terasa U Zlaté studně</a>, reservation for 2, Á la Carte &amp; Tasting menu <span class="tag ok">Confirmed</span></li>
+      </ul>
+    </div>
+
+    <div class="day">
+      <div class="day-head">Mon, July 13 — Prague</div>
+      <ul>
+        <li>7:00–7:45 AM Charles Bridge</li>
+        <li>7:45–8:30 AM Old Town + Astronomical Clock</li>
+        <li>8:30–9:00 AM Coffee break</li>
+        <li>9:00–11:30 AM Prague Castle</li>
+        <li>11:30 AM–12:15 PM Optional library visit</li>
+        <li>7:30–9:30 PM — <a href="https://monarch.cz/en/menu" target="_blank">Monarch restaurant</a>, drink / à la carte dinner for 2. Na Perštýně 15, Praha 1 · +420 703 182 801 · Confirmation <span class="conf">pLkEdh8itC</span> <span class="tag ok">Confirmed</span></li>
+      </ul>
+    </div>
+
+    <div class="day">
+      <div class="day-head">Tue, July 14 — Prague</div>
+      <ul>
+        <li>10:00 AM–9:00 PM — French Market at Kampa ("Voilà Kampa!"), daily Jul 14–19, free. At the foot of Charles Bridge, Kampa Island. French wine, cheese, food, live music. <a href="https://www.francouzskytrh.cz/en/home/" target="_blank">francouzskytrh.cz</a></li>
+        <li>5:30 PM — Bohemia JazzFest, Royal Garden (Královská zahrada), Prague Castle. Free admission. <a href="https://www.bohemiajazzfest.cz/en/" target="_blank">bohemiajazzfest.cz</a></li>
+      </ul>
+    </div>
+
+    <div class="day">
+      <div class="day-head">Wed, July 15 — Prague → Amsterdam</div>
+      <ul>
+        <li>8:30 AM — Leave hotel, check out Falkensteiner (earlier than the 12:00 PM deadline)</li>
+        <li>KL 1354 (KLM) Prague→Amsterdam, 11:15 AM–12:45 PM · Reference <span class="conf">YA5N5Q</span> <span class="tag ok">Confirmed</span></li>
+      </ul>
+    </div>
+
+  </div>
+
+  <div class="tab-panel" id="tab-amsterdam">
+
+    <table class="wx-table">
+      <tr><th>Date</th><th>High / Low</th><th>Sunrise</th><th>Sunset</th></tr>
+      <tr><td>Wed, Jul 15</td><td>80° / 60°</td><td>5:36 AM</td><td>9:55 PM</td></tr>
+      <tr><td>Thu, Jul 16</td><td>68° / 57°</td><td>5:37 AM</td><td>9:54 PM</td></tr>
+      <tr><td>Fri, Jul 17</td><td>73° / 55°</td><td>5:38 AM</td><td>9:53 PM</td></tr>
+      <tr><td>Sat, Jul 18</td><td>77° / 59°</td><td>5:40 AM</td><td>9:52 PM</td></tr>
+      <tr><td>Sun, Jul 19</td><td>77° / 59°</td><td>5:41 AM</td><td>9:51 PM</td></tr>
+    </table>
+    <p class="wx-note">Highs/lows are long-range forecast averages (<a href="https://www.weather25.com/" target="_blank">weather25.com</a>) and will firm up closer to the trip. Sunrise/sunset from <a href="https://www.timeanddate.com/" target="_blank">timeanddate.com</a>.</p>
+
+    <div class="day">
+      <div class="day-head">Wed, July 15 — Arrive Amsterdam</div>
+      <ul>
+        <li>Land AMS 12:45 PM</li>
+        <li>Check in Andaz Amsterdam, Prinsengracht (from 3:00 PM)</li>
+      </ul>
+    </div>
+
+    <div class="day">
+      <div class="day-head">Thu, July 16 — Amsterdam</div>
+      <ul>
+        <li>5:00–6:00 PM — Luxury Cocktail Cruise (Flagship Amsterdam, from Central Station, 2 cocktails) · moved from Sat Jul 18 · Confirmation <span class="conf">359737615</span> <span class="tag ok">Confirmed</span></li>
+        <li>7:15 PM — <a href="https://pesca.restaurant/en/" target="_blank">Pesca Amsterdam</a>, dinner for 2 <span class="tag ok">Confirmed</span></li>
+      </ul>
+    </div>
+
+    <div class="day">
+      <div class="day-head">Fri, July 17 — Amsterdam</div>
+      <ul>
+        <li>5:30 PM — <a href="https://www.nightkitchenamsterdam.com/menu" target="_blank">Night Kitchen Amsterdam</a>, table for 2. Jan Pieter Heijestraat 172H · +31 6 25330624 · €20 prepayment made <span class="tag ok">Confirmed</span></li>
+      </ul>
+    </div>
+
+    <div class="day">
+      <div class="day-head">Sat, July 18 — Amsterdam</div>
+      <ul>
+        <li>11:00 AM — <a href="https://hippiefish.nl/en/" target="_blank">Hippie Fish beach club</a>, 2 adults <span class="tag ok">Confirmed</span></li>
+        <li>2:00 PM — <a href="https://faroutbeachclub.com/" target="_blank">Far Out beach club</a> — train from Amsterdam to the beach, then back</li>
+        <li>8:00 PM — <a href="https://brasserieambassade.nl/" target="_blank">Brasserie Ambassade</a>, dinner for 2. Herengracht 339 · +31 20 555 0255 · Confirmation <span class="conf">JPLgRv9Q2qz</span> <span class="tag ok">Confirmed</span></li>
+        <li>After dinner — Red Light District</li>
+      </ul>
+    </div>
+
+    <div class="day">
+      <div class="day-head">Sun, July 19 — Depart Amsterdam</div>
+      <ul>
+        <li>Check out Andaz Amsterdam (by 12:00 PM)</li>
+        <li>United AMS→ORD→CHS, 12:00 PM–9:48 PM · Confirmation <span class="conf">PQT6PL</span></li>
+      </ul>
+    </div>
+
+  </div>
+
+  <h2>Still outstanding</h2>
+  <div class="outstanding">
+    <ul>
+      <li>Lokál Dlouhááá — no reservation exists because this place is walk-in only (nothing to confirm).</li>
+    </ul>
+  </div>
+
+  <footer>Updated July 2, 2026</footer>
+
+</div>
+
+<script>
+  const tabButtons = document.querySelectorAll('.tab-btn');
+  const tabPanels = document.querySelectorAll('.tab-panel');
+
+  tabButtons.forEach((button) => {
+    button.addEventListener('click', () => {
+      tabButtons.forEach((b) => b.classList.remove('active'));
+      tabPanels.forEach((panel) => panel.classList.remove('active'));
+
+      button.classList.add('active');
+      const target = document.getElementById(`tab-${button.dataset.tab}`);
+      if (target) target.classList.add('active');
+    });
+  });
+</script>
+</body>
+</html>
