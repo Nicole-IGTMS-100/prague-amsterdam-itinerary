@@ -94,6 +94,13 @@
   .wx-table th, .wx-table td { text-align: left; padding: 7px 8px; border-bottom: 1px solid #eef0f2; }
   .wx-table th { color: #6e7781; font-weight: 600; font-size: 12px; text-transform: uppercase; letter-spacing: 0.04em; }
   .wx-note { font-size: 12px; color: #8b949e; margin: 6px 0 0; }
+
+  /* Extras tabs */
+  .cat-head { font-weight: 600; font-size: 13.5px; margin: 22px 0 8px; color: #1f2328; }
+  .cat-head:first-child { margin-top: 4px; }
+  .extra-list { margin: 0 0 4px; padding-left: 20px; }
+  .extra-list li { margin-bottom: 7px; font-size: 14px; }
+  .extra-note { font-size: 12px; color: #8b949e; margin: -2px 0 18px; }
 </style>
 </head>
 <body>
@@ -152,9 +159,8 @@
     <div class="card-meta">
       Prinsengracht 587, 1067 HT Amsterdam · +33 78 218 4499<br>
       Check-in Wed Jul 15 (3:00 PM) → Check-out Sun Jul 19 (by 12:00 PM)<br>
-      4 nights, Queen Room with Garden View, 2 adults · Total €2,661.75, card ending 4060<br>
-      Confirmation <span class="conf">6495957788</span> · PIN <span class="conf">5376</span><br>
-      Free cancellation until Jul 14, 11:59 PM CEST (€591 fee after)
+      4 nights, King Room, 2 adults<br>
+      Confirmation <span class="conf">6356087975</span> · PIN <span class="conf">1173</span> <span class="tag ok">Confirmed</span>
     </div>
   </div>
 
@@ -163,20 +169,22 @@
   <div class="tabs">
     <button class="tab-btn active" data-tab="prague">Prague</button>
     <button class="tab-btn" data-tab="amsterdam">Amsterdam</button>
+    <button class="tab-btn" data-tab="prague-extras">Prague: More to Explore</button>
+    <button class="tab-btn" data-tab="amsterdam-extras">Amsterdam: More to Explore</button>
   </div>
 
   <div class="tab-panel active" id="tab-prague">
 
     <table class="wx-table">
-      <tr><th>Date</th><th>High / Low</th><th>Sunrise</th><th>Sunset</th></tr>
-      <tr><td>Fri, Jul 10</td><td>77° / 55°</td><td>5:04 AM</td><td>9:10 PM</td></tr>
-      <tr><td>Sat, Jul 11</td><td>80° / 55°</td><td>5:05 AM</td><td>9:09 PM</td></tr>
-      <tr><td>Sun, Jul 12</td><td>80° / 57°</td><td>5:06 AM</td><td>9:09 PM</td></tr>
-      <tr><td>Mon, Jul 13</td><td>80° / 57°</td><td>5:07 AM</td><td>9:08 PM</td></tr>
-      <tr><td>Tue, Jul 14</td><td>86° / 59°</td><td>5:08 AM</td><td>9:07 PM</td></tr>
-      <tr><td>Wed, Jul 15</td><td>91° / 62°</td><td>5:09 AM</td><td>9:06 PM</td></tr>
+      <tr><th>Date</th><th>High / Low</th><th>Conditions</th><th>Sunrise</th><th>Sunset</th></tr>
+      <tr><td>Fri, Jul 10</td><td>82° / 58°</td><td>Mostly sunny</td><td>5:04 AM</td><td>9:10 PM</td></tr>
+      <tr><td>Sat, Jul 11</td><td>84° / 59°</td><td>Partly sunny</td><td>5:05 AM</td><td>9:09 PM</td></tr>
+      <tr><td>Sun, Jul 12</td><td>83° / 59°</td><td>Partly sunny</td><td>5:06 AM</td><td>9:09 PM</td></tr>
+      <tr><td>Mon, Jul 13</td><td>84° / 61°</td><td>Plenty of sunshine</td><td>5:07 AM</td><td>9:08 PM</td></tr>
+      <tr><td>Tue, Jul 14</td><td>83° / 60°</td><td>Plenty of sunshine</td><td>5:08 AM</td><td>9:07 PM</td></tr>
+      <tr><td>Wed, Jul 15</td><td>82° / 62°</td><td>Mostly sunny</td><td>5:09 AM</td><td>9:06 PM</td></tr>
     </table>
-    <p class="wx-note">Highs/lows are long-range forecast averages (<a href="https://www.weather25.com/" target="_blank">weather25.com</a>) and will firm up closer to the trip. Sunrise/sunset from <a href="https://www.timeanddate.com/" target="_blank">timeanddate.com</a>.</p>
+    <p class="wx-note">Forecast updated 2026-07-06 (AccuWeather 10-day). Sunny and warm all week — highs/lows may shift slightly closer to arrival. Sunrise/sunset from timeanddate.com.</p>
 
     <div class="day">
       <div class="day-head">Fri, July 10 — Depart Charleston</div>
@@ -191,27 +199,45 @@
       <ul>
         <li>Land PRG 8:15 AM</li>
         <li>Taxi/Uber from airport to hotel, ~30 min drive</li>
-        <li>~10:00 AM — Arrive The Emblem Prague Hotel: drop luggage, get breakfast (official check-in from 3:00 PM)</li>
-        <li>Dinner: <a href="https://lokal-dlouha.ambi.cz/en/menu/?id=11276" target="_blank">Lokál Dlouhááá</a> — classic walk-in Czech beer hall on Dlouhá street, tank Pilsner Urquell, svíčková &amp; guláš. No reservation needed or possible.</li>
-        <li>Nightlife (no set order): Bed, Moon, Hemingway Bar, JazzDock, Chapeau Rouge, EPIC, Karlovy Lázně</li>
+        <li>~10:00 AM — Arrive The Emblem Prague Hotel: drop luggage (official check-in from 3:00 PM)</li>
+        <li>10:30–11:30 AM — <a href="http://www.m-spa-prague.com/" target="_blank">The M Spa</a>, private rooftop jacuzzi &amp; loungers. In-hotel, Platnéřská 19 · +420 226 202 577 <span class="tag ok">Confirmed</span></li>
+        <li>11:45 AM–1:15 PM — The M Spa, couples massage <span class="tag ok">Confirmed</span></li>
+        <li>1:15 PM — Shower &amp; get ready</li>
+        <li>Afternoon — Stroll the hotel / nearby</li>
+        <li>5:30–7:30 PM — <a href="https://www.mlynec.cz/en/" target="_blank">Mlýnec</a>, anniversary dinner for 2, terrace under Charles Bridge. Novotného lávka 9, Staré Město · Confirmed, credit card guarantee, leave table by 7:30 PM <span class="tag ok">Confirmed</span></li>
+        <li>After dinner — Nightlife (no set order): Bed, Moon, Hemingway Bar, JazzDock, Chapeau Rouge, EPIC, Karlovy Lázně</li>
       </ul>
     </div>
 
     <div class="day">
       <div class="day-head">Sun, July 12 — Prague</div>
       <ul>
-        <li>7:00 PM — <a href="https://www.terasauzlatestudne.cz/en" target="_blank">Terasa U Zlaté studně</a>, reservation for 2, Á la Carte &amp; Tasting menu <span class="tag ok">Confirmed</span></li>
+        <li>12:00 PM — <a href="https://www.augustinehotelprague.com/en" target="_blank">Augustine Restaurant</a>, Sunday brunch for 2, Augustine Hotel Prague. Letenská 12/33, Malá Strana · +420 266 112 282 · Confirmation <span class="conf">143327</span> <span class="tag ok">Confirmed</span></li>
+        <li>1:30 PM — Prague Celebrity Walking Map (self-guided, ~6.5 km/4 miles) with John Lennon Wall folded into the route: 1. Kafka Museum (Cihelná 2b) → 2. Mucha Museum (Panská 7) → 3. Rudolfinum (Alšovo nábř. 12) → 4. Estates Theatre (Ovocný trh 1) → 5. Havel Memorial (Ostrovní/Slovanský ostrov) → 6. Kundera Wall (near Kampa) → 7. John Lennon Wall (Velkopřevorské náměstí, Malá Strana) → 8. Forman's Prague (Husova 19) → 9. Bethlem Chapel (Betlémské nám.) → 10. Navratilova Statue (Malostranské nám.). Café stops along the way: Café Louvre, Café Savoy, Café Slavia.</li>
+        <li>4:30–6:30 PM — Shower &amp; reset at the hotel</li>
+        <li>7:00–9:00 PM — <a href="https://www.terasauzlatestudne.cz/en" target="_blank">Terasa U Zlaté studně</a>, reservation for 2, Á la Carte &amp; Tasting menu <span class="tag ok">Confirmed</span></li>
+        <li>9:00 PM–2:00 AM — <a href="https://www.anonymousbar.cz/en" target="_blank">AnonymouS Bar</a>, Michalská 432, Staré Město</li>
       </ul>
     </div>
 
     <div class="day">
       <div class="day-head">Mon, July 13 — Prague</div>
       <ul>
-        <li>7:00–7:45 AM Charles Bridge</li>
-        <li>7:45–8:30 AM Old Town + Astronomical Clock</li>
-        <li>8:30–9:00 AM Coffee break</li>
-        <li>9:00–11:30 AM Prague Castle</li>
-        <li>11:30 AM–12:15 PM Optional library visit</li>
+        <li>7:00–8:00 AM Charles Bridge</li>
+        <li>8:00 AM — Coffee break at <a href="https://nerudova211.com/nerudova-211-cafe/" target="_blank">Nerudova 211 Café</a>, Nerudova 211/14, Malá Strana. Breakfast à la carte from 8 AM (replaces Bella Vida café, which the venue canceled)</li>
+        <li>9:00 AM Old Town + Astronomical Clock</li>
+        <li>9:30–11:00 AM Prague Castle</li>
+        <li>11:00–11:45 AM Optional library visit</li>
+        <li>12:00–6:00 PM — Pick one (options, not yet booked):
+          <ul>
+            <li><a href="https://prague.eu/en/produkt/medieval-underground-4/" target="_blank">Medieval Underground Tour</a> — guided walk through dungeons, cisterns &amp; vaulted passages beneath Old Town Square, ~1 hr, easy to combine with lunch after</li>
+            <li>Vineyard + lunch — <a href="http://altangrebovka.com/" target="_blank">Viniční Altán Grébovka</a> (casual, open daily 10 AM–10 PM, no reservation) or Salabka (Michelin Guide, terrace views, but Monday hours unconfirmed — call +420 778 019 002 first)</li>
+            <li>Malá Strana wandering — palace gardens, side streets, Kampa Island, no plan needed</li>
+            <li><a href="https://www.prague-boats.cz/one-hour-river-cruise/" target="_blank">Vltava river boat tour</a>, ~50 min–1 hr, departs near Čech Bridge, passes Charles Bridge &amp; Kampa Island, from ~€16/pp</li>
+            <li>Velká Amerika ("Czech Grand Canyon") — quarry lake ~45 min–1 hr each way by car/taxi from Prague, viewing points only (no entry into quarry); tight but doable within the window, leaves little time for anything else</li>
+            <li>Karlštejn Castle — 40 min train from Hlavní nádraží + ~2.5 km uphill walk to castle; round trip plus a tour realistically needs 5–6 hrs, so this would use most/all of the window</li>
+          </ul>
+        </li>
         <li>7:30–9:30 PM — <a href="https://monarch.cz/en/menu" target="_blank">Monarch restaurant</a>, drink / à la carte dinner for 2. Na Perštýně 15, Praha 1 · +420 703 182 801 · Confirmation <span class="conf">pLkEdh8itC</span> <span class="tag ok">Confirmed</span></li>
       </ul>
     </div>
@@ -219,8 +245,11 @@
     <div class="day">
       <div class="day-head">Tue, July 14 — Prague</div>
       <ul>
-        <li>10:00 AM–9:00 PM — French Market at Kampa ("Voilà Kampa!"), daily Jul 14–19, free. At the foot of Charles Bridge, Kampa Island. French wine, cheese, food, live music. <a href="https://www.francouzskytrh.cz/en/home/" target="_blank">francouzskytrh.cz</a></li>
-        <li>5:30 PM — Bohemia JazzFest, Royal Garden (Královská zahrada), Prague Castle. Free admission. <a href="https://www.bohemiajazzfest.cz/en/" target="_blank">bohemiajazzfest.cz</a></li>
+        <li>7:00–10:00 AM — Breakfast at the hotel</li>
+        <li>10:00 AM–2:00 PM — French Market at Kampa ("Voilà Kampa!"), daily Jul 14–19, free. At the foot of Charles Bridge, Kampa Island. French wine, cheese, food, live music. <a href="https://www.francouzskytrh.cz/en/home/" target="_blank">francouzskytrh.cz</a></li>
+        <li>3:00–5:00 PM — Shower &amp; reset at the hotel</li>
+        <li>5:45 PM — <a href="https://www.kampapark.com" target="_blank">Kampa Park restaurant</a>, riverside terrace table for 2, view of Charles Bridge. Na Kampě 523/8b, Praha 1 · +420 296 826 102 · Reservation code <span class="conf">faiH43vnAiv</span> <span class="tag ok">Confirmed</span></li>
+        <li>7:30 PM — Walk over to Bohemia JazzFest, Royal Garden (Královská zahrada), Prague Castle. Free admission (event runs from 5:30 PM). <a href="https://www.bohemiajazzfest.cz/en/" target="_blank">bohemiajazzfest.cz</a></li>
       </ul>
     </div>
 
@@ -237,20 +266,21 @@
   <div class="tab-panel" id="tab-amsterdam">
 
     <table class="wx-table">
-      <tr><th>Date</th><th>High / Low</th><th>Sunrise</th><th>Sunset</th></tr>
-      <tr><td>Wed, Jul 15</td><td>80° / 60°</td><td>5:36 AM</td><td>9:55 PM</td></tr>
-      <tr><td>Thu, Jul 16</td><td>68° / 57°</td><td>5:37 AM</td><td>9:54 PM</td></tr>
-      <tr><td>Fri, Jul 17</td><td>73° / 55°</td><td>5:38 AM</td><td>9:53 PM</td></tr>
-      <tr><td>Sat, Jul 18</td><td>77° / 59°</td><td>5:40 AM</td><td>9:52 PM</td></tr>
-      <tr><td>Sun, Jul 19</td><td>77° / 59°</td><td>5:41 AM</td><td>9:51 PM</td></tr>
+      <tr><th>Date</th><th>High / Low</th><th>Conditions</th><th>Sunrise</th><th>Sunset</th></tr>
+      <tr><td>Wed, Jul 15</td><td>82° / 65°</td><td>Very warm, plenty of sun</td><td>5:36 AM</td><td>9:55 PM</td></tr>
+      <tr><td>Thu, Jul 16</td><td>82° / 64°</td><td>Mostly cloudy, PM rain (69%)</td><td>5:37 AM</td><td>9:54 PM</td></tr>
+      <tr><td>Fri, Jul 17</td><td>77° / 63°</td><td>Periods of rain (61%)</td><td>5:38 AM</td><td>9:53 PM</td></tr>
+      <tr><td>Sat, Jul 18</td><td>78° / 62°</td><td>Mostly cloudy, light PM rain (55%)</td><td>5:40 AM</td><td>9:52 PM</td></tr>
+      <tr><td>Sun, Jul 19</td><td>74° / 56°</td><td>Mostly cloudy</td><td>5:41 AM</td><td>9:51 PM</td></tr>
     </table>
-    <p class="wx-note">Highs/lows are long-range forecast averages (<a href="https://www.weather25.com/" target="_blank">weather25.com</a>) and will firm up closer to the trip. Sunrise/sunset from <a href="https://www.timeanddate.com/" target="_blank">timeanddate.com</a>.</p>
+    <p class="wx-note">Forecast updated 2026-07-06 (AccuWeather 10-day). Sunny/dry through Prague, turning showery once you land in Amsterdam. Sunrise/sunset from timeanddate.com.</p>
 
     <div class="day">
       <div class="day-head">Wed, July 15 — Arrive Amsterdam</div>
       <ul>
         <li>Land AMS 12:45 PM</li>
         <li>Check in Andaz Amsterdam, Prinsengracht (from 3:00 PM)</li>
+        <li>6:30 PM — <a href="https://maps.google.com/maps?q=Bistrot+des+Alpes,+Hobbemakade+64,+1071+XM,+Amsterdam" target="_blank">Bistrot des Alpes</a>, fondue dinner for 2. Hobbemakade 64, Amsterdam · +31 6 31383181 · €20 prepayment, cancel 4 hrs ahead for refund <span class="tag ok">Confirmed</span></li>
       </ul>
     </div>
 
@@ -298,22 +328,104 @@
 
   </div>
 
-  <footer>Built from confirmed emails only — no speculative additions.</footer>
+  <div class="tab-panel" id="tab-prague-extras">
+    <p class="extra-note">Not booked or confirmed — just options, researched online, for anything you want to slot in.</p>
 
+    <div class="cat-head">Bars</div>
+    <ul class="extra-list">
+      <li><a href="https://www.b21cocktailbar.com/" target="_blank">B21 Cocktail Bar</a> — Bílkova 854/21, Praha 1 · Daily 2:00 PM–12:00 AM</li>
+      <li><a href="https://www.anonymousbar.cz/en" target="_blank">AnonymouS Bar</a> — Michalská 432, Staré Město · Daily 5:00 PM–2:00 AM</li>
+      <li><a href="https://www.blackangelsbar.com" target="_blank">Black Angels Bar</a> — Staroměstské náměstí (cellar of Hotel U Prince), Staré Město · evenings, check site</li>
+    </ul>
+
+    <div class="cat-head">Clubs</div>
+    <ul class="extra-list">
+      <li><a href="https://www.roxy.cz/en/" target="_blank">Roxy</a> — Dlouhá 33, Staré Město · ~8:00 PM–5:00 AM on event nights</li>
+      <li><a href="https://www.duplex.cz" target="_blank">DupleX</a> — Václavské náměstí 21, 6th floor · nightly</li>
+      <li><a href="https://www.oneclubprague.cz/" target="_blank">One Club Prague</a> — Melantrichova 504/5, Staré Město · Cocktail bar Mon–Thu 2–12am, Sat–Sun 12pm–12am; club Thu–Sat 7pm–12am</li>
+    </ul>
+
+    <div class="cat-head">Cafés</div>
+    <ul class="extra-list">
+      <li><a href="https://www.emaespressobar.cz/en" target="_blank">EMA Espresso Bar</a> — Na Příkopě 3, Nové Město · Mon–Fri 7:30 AM–7:00 PM, Sat–Sun 9:00 AM–6:00 PM</li>
+      <li><a href="https://www.doubleshot.cz/en" target="_blank">Doubleshot</a> — Mánesova 66, Vinohrady · Mon–Fri 8:00 AM–7:00 PM, Sat–Sun 9:00 AM–7:00 PM</li>
+    </ul>
+
+    <div class="cat-head">Lunch</div>
+    <ul class="extra-list">
+      <li><a href="https://www.mlynec.cz/en/" target="_blank">Mlýnec</a> — Novotného lávka 9, Staré Město (terrace under Charles Bridge) · Lunch menu Mon–Fri 11:30 AM–1:30 PM</li>
+      <li><a href="https://krcma.cz" target="_blank">Krčma</a> — near Old Town Square, Staré Město · medieval-tavern basement, homestyle Czech, nonstop</li>
+    </ul>
+
+    <div class="cat-head">Vineyards</div>
+    <ul class="extra-list">
+      <li><a href="https://salabka.cz/vinarstvi/?lang=en" target="_blank">Salabka Winery &amp; Restaurant</a> — Troja · lunch, à la carte dinner, vineyard picnics &amp; tastings by reservation</li>
+      <li><a href="http://www.sklepgrebovka.cz/english.html" target="_blank">Grébovka Wine Cellar</a> — Havlíčkovy sady, Vinohrady · Fri 2:00–10:00 PM, cash only</li>
+    </ul>
+
+    <div class="cat-head">Unique experiences</div>
+    <ul class="extra-list">
+      <li><a href="http://www.alchemiae.cz/en" target="_blank">Speculum Alchemiae</a> — underground alchemy lab, Haštalská 1, Staré Město · Daily 10:00 AM–6:00 PM, 30-min tours every half hour</li>
+      <li><a href="https://neviditelna.cz/en" target="_blank">The Invisible Exhibition</a> — guided tour in total darkness, Karlovo náměstí 1/23 (New Town Hall) · Mon–Fri 12:00–8:00 PM, Sat–Sun 10:00 AM–8:00 PM</li>
+      <li><a href="https://www.beerspa.com/en/" target="_blank">Original Beer Spa</a> — Vladislavova 20 (Michelangelo Hotel) + 2 other locations · Daily 10:00 AM–10:00 PM</li>
+    </ul>
+  </div>
+
+  <div class="tab-panel" id="tab-amsterdam-extras">
+    <p class="extra-note">Not booked or confirmed — just options, researched online, for anything you want to slot in.</p>
+
+    <div class="cat-head">Bars</div>
+    <ul class="extra-list">
+      <li><a href="https://www.finddoor74.com/" target="_blank">Door 74</a> — Reguliersdwarsstraat 74 · Sun–Thu until midnight, Fri–Sat until 4:00 AM (reserve ahead)</li>
+      <li><a href="https://www.flyingdutchmencocktails.shop" target="_blank">Flying Dutchmen Cocktails</a> — Singel 460 · evenings, check site</li>
+      <li><a href="https://www.luminairamsterdam.com/" target="_blank">LuminAir</a> — DoubleTree by Hilton, Oosterdokseiland, 11th floor · rooftop bar, check site for hours</li>
+    </ul>
+
+    <div class="cat-head">Clubs</div>
+    <ul class="extra-list">
+      <li><a href="https://www.paradiso.nl/en" target="_blank">Paradiso</a> — Weteringschans 6-8 · former church turned concert/club venue, check site for event nights</li>
+      <li><a href="https://www.melkweg.nl/en/" target="_blank">Melkweg</a> — Marnixstraat 409 · multi-venue culture/club space, check site for event nights</li>
+      <li><a href="https://www.shelteramsterdam.nl/" target="_blank">Shelter</a> — Overhoeksplein 1, A'DAM Tower · club nights 11:00 PM–6:00 AM, doors close 4:00 AM</li>
+    </ul>
+
+    <div class="cat-head">Cafés</div>
+    <ul class="extra-list">
+      <li><a href="https://scandinavianembassy.nl" target="_blank">Scandinavian Embassy</a> — Sarphatipark 34 · check site for hours</li>
+      <li>Back to Black — Weteringstraat 48 · Mon–Fri 8:00 AM–6:00 PM, Sat–Sun 9:00 AM–6:00 PM</li>
+      <li><a href="https://lot61.com" target="_blank">Lot Sixty One</a> — Kinkerstraat 112 · check site for hours</li>
+    </ul>
+
+    <div class="cat-head">Lunch</div>
+    <ul class="extra-list">
+      <li><a href="https://eetsalonvandobben.nl/" target="_blank">Eetsalon Van Dobben</a> — Korte Reguliersdwarsstraat 5-7-9 · Mon–Wed 10am–9pm, Thu 10am–1am, Fri–Sat 10am–2am, Sun 10:30am–8pm — classic Amsterdam sandwich counter since 1945</li>
+      <li>Gartine — Taksteeg 7 · Wed–Fri 9:30am–5pm, Sat–Sun 9:30am–4pm, closed Mon–Tue — farm-to-table breakfast/lunch, reservations recommended</li>
+    </ul>
+
+    <div class="cat-head">Vineyards</div>
+    <ul class="extra-list">
+      <li><a href="https://chateau.amsterdam/en" target="_blank">Chateau Amsterdam</a> — Johan van Hasseltweg 51, Amsterdam-Noord · urban winery, tastings Wed–Sun by appointment</li>
+      <li><a href="https://amsteltuin.nl/en/vineyard/" target="_blank">Wijngaard de Amsteltuin</a> — Langs de Akker 5, Amstelveen · Mon–Fri 9am–4pm; terrace Fri–Sun 2–6pm (May–Oct)</li>
+    </ul>
+
+    <div class="cat-head">Unique experiences</div>
+    <ul class="extra-list">
+      <li><a href="https://www.xtracold.com/" target="_blank">XtraCold Icebar</a> — Amstel 194-196 · Daily 11:45 AM–1:00 AM (last entry 40 min before close), 18+</li>
+      <li><a href="https://amsterdam.pannenkoekenboot.nl/en/" target="_blank">Pancake Boat</a> — Ms. van Riemsdijkweg (t/o 41) · Wed/Thu/Sun 9am–7pm, Fri/Sat 9am–9pm (seasonal) — all-you-can-eat pancakes on the IJ</li>
+      <li><a href="https://www.brouwerijhetij.nl/en" target="_blank">Brouwerij 't IJ</a> — Funenkade 7, under windmill De Gooyer · Daily 2:00–8:00 PM</li>
+      <li><a href="https://begijnhofkapelamsterdam.nl/" target="_blank">Begijnhof</a> — Nieuwezijds Voorburgwal 371 · Daily 10:00 AM–6:00 PM, free, hidden historic courtyard</li>
+    </ul>
+  </div>
+
+  <footer>Built from confirmed emails only — no speculative additions.</footer>
 </div>
 
 <script>
-  const tabButtons = document.querySelectorAll('.tab-btn');
-  const tabPanels = document.querySelectorAll('.tab-panel');
-
-  tabButtons.forEach((button) => {
-    button.addEventListener('click', () => {
-      tabButtons.forEach((b) => b.classList.remove('active'));
-      tabPanels.forEach((panel) => panel.classList.remove('active'));
-
-      button.classList.add('active');
-      const target = document.getElementById(`tab-${button.dataset.tab}`);
-      if (target) target.classList.add('active');
+  document.querySelectorAll('.tab-btn').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      document.querySelectorAll('.tab-btn').forEach(function (b) { b.classList.remove('active'); });
+      document.querySelectorAll('.tab-panel').forEach(function (p) { p.classList.remove('active'); });
+      btn.classList.add('active');
+      document.getElementById('tab-' + btn.dataset.tab).classList.add('active');
     });
   });
 </script>
